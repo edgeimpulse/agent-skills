@@ -2,7 +2,7 @@
 name: ei-build-studio-extensions
 description: Build Edge Impulse Studio extensions, which are web apps in any language or framework that Studio embeds in an iframe on a project, impulse, DSP block, or learn block page. Use when asked to create, register, debug, secure, or deploy an extension; read the context Studio passes in URL parameters (projectId, impulseId, dspId, learnId, studioHost, ingestionHost, sharedState); get the project API key over postMessage (apiKey=__POSTMESSAGE__, REQUEST_API_KEY, set_api_key); call the Studio and Ingestion APIs with the edge-impulse-api bindings or fetch, taking endpoints from the OpenAPI spec; run jobs; show authenticated sample media; save settings or results in extension shared state; read learn block custom data; resize the iframe; work inside the iframe sandbox; or set the Content-Security-Policy, including frame-ancestors. Covers plain HTML, React, Vue, Svelte, Angular, Pyodide, and backend-proxy apps, and ships a dependency-free helper module, an unstyled starter, and a dev server.
 metadata:
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # Build Edge Impulse Studio extensions

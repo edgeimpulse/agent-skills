@@ -2,7 +2,7 @@
 name: ei-api
 description: Work with the Edge Impulse Studio, Ingestion, and Remote Management APIs; CLI tools; Linux runners; SDKs; custom blocks; and Studio extension registration. Use for project and sample management, data upload, model training and testing, deployment builds, device control, job monitoring, registering or enabling Studio extensions, automation, or any programmatic Edge Impulse platform integration. To build the extension web app itself, use ei-build-studio-extensions.
 metadata:
-  version: "1.0.3"
+  version: "1.0.4"
 ---
 
 # Edge Impulse API and ecosystem
