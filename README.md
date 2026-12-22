@@ -78,6 +78,12 @@ Stable skills are ready for everyday use. Experimental skills are newer, may cha
 | [`ei-build-custom-ai-labeling-blocks`](skills/.experimental/ei-build-custom-ai-labeling-blocks) | Experimental | Automatic labels and bounding boxes, with preview mode |
 | [`ei-build-custom-synthetic-data-blocks`](skills/.experimental/ei-build-custom-synthetic-data-blocks) | Experimental | Generate samples and upload them through the Ingestion API |
 
+### Studio extensions
+
+| Skill | Status | What it does |
+| --- | --- | --- |
+| [`ei-build-studio-extensions`](skills/ei-build-studio-extensions) | Stable | Web apps in any stack that Studio embeds in a project, with postMessage API keys and shared state |
+
 ## Installation
 
 The [`skills`](https://github.com/vercel-labs/skills) CLI from Vercel installs skills for [many coding agents](https://github.com/vercel-labs/skills#supported-agents), including Claude Code, Codex, Cursor, and OpenCode.
